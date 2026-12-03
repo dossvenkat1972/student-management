@@ -35,6 +35,7 @@ function App() {
       fontFamily: "Arial"
     }}>
       <h1>AWS Student Management System</h1>
+      <h1>Welcome to Elevate Academy</h1>
 
       <h2>Add Student</h2>
 
